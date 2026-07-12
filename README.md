@@ -30,7 +30,7 @@ governed by GitHub.
 ## Confirmed public identity
 
 - Application name: Budi
-- Public developer name: Budi Studio
+- Public developer name: Kami27 Studio
 - Legal operator: Kyrylo Miroshnychenko
 - Privacy contact: budi.app.contact@gmail.com
 
