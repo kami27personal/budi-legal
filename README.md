@@ -19,6 +19,14 @@ Publish from:
 - Branch: `main`
 - Folder: repository root
 
+The Privacy Policy is hosted using GitHub Pages. Visitors' browsers connect
+directly to GitHub Pages to load the page, and Budi does not append local habit
+data to the policy URL.
+
+This repository intentionally contains no custom analytics, tracking scripts,
+advertising, or JavaScript. GitHub's own hosting and privacy practices remain
+governed by GitHub.
+
 ## Confirmed public identity
 
 - Application name: Budi
